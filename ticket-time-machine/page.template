@@ -1,0 +1,11 @@
+﻿import { UiPage } from '@servicenow/sdk/core'
+import page from '../client/index.html'
+
+UiPage({
+    $id: Now.ID['replay'],
+    endpoint: '__SCOPE___timeline.do',
+    direct: true,
+    html: page,
+    description: 'Read-only incident replay using session-authorized Table API data',
+})
+
