@@ -1,0 +1,17 @@
+{
+  "name": "API X-Ray",
+  "projectId": "x-1885084-api-xray-api-xray-lux",
+  "basename": "api-xray",
+  "srcDir": "src/lux",
+  "landing": "/dashboard",
+  "createAnalyticsApp": false,
+  "development": {
+    "auth": "basic"
+  },
+  "build": {
+    "exclude": [
+      "**/*.test.js",
+      "**/test/**"
+    ]
+  }
+}

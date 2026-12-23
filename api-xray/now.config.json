@@ -1,0 +1,15 @@
+{
+  "scope": "x_1885084_api_xray",
+  "scopeId": "416d0c880ecc42748958bb0fc7c4d771",
+  "name": "API X-Ray",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
