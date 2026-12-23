@@ -1,10 +1,10 @@
-﻿import {fields,replay} from './model.js'
+import {fields,replay} from './model.js'
 export async function load(number){
  if(!/^INC\d{1,15}$/.test(number))throw Error('Enter an incident number such as INC0000060.')
  let now
  async function read(table,query,columns,limit=201,display=false){
    const params=new URLSearchParams({sysparm_query:query,sysparm_fields:columns,sysparm_limit:String(limit),sysparm_exclude_reference_link:'true',sysparm_display_value:String(display)})
-   const r=await fetch('/api/now/table/'+table+'?'+params,{headers:{Accept:'application/json','X-UserToken':window.g_ck||''},cache:'no-store',signal:AbortSignal.timeout(18000)})
+   const r=await fetch('/api/now/table/'+table+'?'+params,{headers:{Accept:'application/json','X-UserToken':globalThis.__CSRF_TOKEN__||window.g_ck||''},cache:'no-store',signal:AbortSignal.timeout(18000)})
    if(!r.ok)throw Error('Cannot read '+table+' (HTTP '+r.status+'). Check your session and access.')
    if(!now)now=Date.parse(r.headers.get('Date'))||Date.now()
    const rows=(await r.json()).result

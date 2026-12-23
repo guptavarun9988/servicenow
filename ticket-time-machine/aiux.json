@@ -1,0 +1,17 @@
+{
+  "name": "Ticket Time Machine",
+  "projectId": "x-12345-replay-ticket-time-machine",
+  "basename": "ticket-time-machine",
+  "srcDir": "src/lux",
+  "landing": "/dashboard",
+  "createAnalyticsApp": false,
+  "development": {
+    "auth": "basic"
+  },
+  "build": {
+    "exclude": [
+      "**/*.test.js",
+      "**/test/**"
+    ]
+  }
+}

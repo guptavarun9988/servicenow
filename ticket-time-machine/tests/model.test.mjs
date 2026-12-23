@@ -1,6 +1,6 @@
-﻿import test from 'node:test'
+import test from 'node:test'
 import assert from 'node:assert/strict'
-import {replay,time,duration} from '../src/client/model.js'
+import {replay,time,duration} from '../src/lux/model.js'
 const stamp=n=>'2026-01-01 0'+n+':00:00'
 const ticket={sys_created_on:stamp(0),closed_at:stamp(6),resolved_at:stamp(5),state:'7',assignment_group:'B',reassignment_count:'2'}
 const change=(h,oldvalue,newvalue,fieldname='assignment_group',record_checkpoint=1)=>({sys_created_on:stamp(h),fieldname,oldvalue,newvalue,record_checkpoint})

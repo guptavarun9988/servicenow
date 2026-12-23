@@ -25,3 +25,5 @@ pages/.widget-sandbox-bare/
 .aix/
 now.config.json
 src/fluent/
+
+src/client/replay.js

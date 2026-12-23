@@ -1,34 +1,12 @@
-﻿<html lang="en"><head>
-<sdk:now-ux-globals></sdk:now-ux-globals>
-<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Ticket Time Machine</title>
-<script type="module" src="./main.js"></script>
-</head><body>
-<header><div class="brand"><span class="logo" aria-hidden="true">↶</span> Ticket Time Machine</div>
-<div class="modes"><button id="sim">Scenario Replay</button><button id="live">Live Replay</button></div></header>
-<main><form hidden="hidden"><label for="number">Incident</label><input id="number" placeholder="INC0000060" maxlength="18" required="required" /><button id="load">Load replay</button></form>
-<nav id="library" aria-label="Simulated cases"><strong>Simulated cases</strong><button data-case="vpn">VPN handoffs</button><button data-case="dock">Dock replacement</button><button data-case="payroll">Payroll export</button></nav><p id="message" role="status"></p>
-<div id="view" hidden="hidden">
-<div class="eyebrow" id="reference"></div><h1 id="title"></h1>
-<div id="warnings"></div>
-<section id="review" hidden="hidden"></section><section id="metrics"></section>
-<div class="grid">
-<div>
-<section class="player"><div class="row"><span class="eyebrow">INCIDENT REPLAY</span><span id="count"></span></div>
-<h2 id="date"></h2><div id="event" aria-live="polite"></div>
-<div id="context"></div><div id="snapshot"></div>
-<input type="range" id="seek" aria-label="Replay position" min="0" value="0" />
-<div class="controls"><button id="play">Play</button><button id="prev">Previous</button><button id="next">Next</button>
-<select id="speed" aria-label="Playback speed"><option value="4000">0.5×</option><option value="2000" selected="selected">1×</option><option value="1000">2×</option></select></div>
-<small>One step per timestamp. Playback compresses elapsed time.</small></section>
-<section id="action" hidden="hidden"></section><section><h2 id="groupTitle"></h2><div id="groups"></div><small>Elapsed assignment time includes holds. It does not measure effort.</small></section>
-<section id="gap"><h2>Longest gap between tracked changes</h2><div id="quiet"></div><small>Only state, priority, group and assignee changes count. Work may have continued between updates.</small></section>
-<section id="agreements"><h2>Service level agreements</h2><div id="sla"></div><small>Current SLA stages. Start and end markers use recorded times. An end time does not identify when a breach occurred.</small></section>
-</div>
-<div><section id="breakdown">
-<div class="row"><h2>Where did the time go?</h2><button id="clock">Support hours</button></div>
-<small id="basis"></small><div id="stages"></div><strong id="sum"></strong><small id="timing"></small></section>
-<section class="rail"><div class="row"><h2>Event history</h2><span>UTC</span></div><div id="timeline"></div></section>
-</div></div>
-<footer>Read-only · ServiceNow incident history · All timestamps in UTC. Names and labels reflect current records. Missing audit entries can affect reconstructed intervals.</footer></div></main>
-</body></html>
+<html lang="en">
+  <head>
+    <sdk:now-ux-globals></sdk:now-ux-globals>
+    <title>Ticket Time Machine</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" src="./replay.js"></script>
+  </head>
+  <body style="margin:0">
+    <div id="app"></div>
+  </body>
+</html>

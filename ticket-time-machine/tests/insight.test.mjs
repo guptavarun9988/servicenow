@@ -1,4 +1,4 @@
-﻿import {review} from '../src/client/insight.js'
+import {review} from '../src/lux/insight.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 const model=(fieldname,...values)=>({label:(k,v)=>v,frames:values.slice(1).map((newvalue,i)=>({events:[{fieldname,newvalue,oldvalue:values[i]}],span:15000,state:{state:newvalue}}))})

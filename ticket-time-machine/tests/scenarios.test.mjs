@@ -1,7 +1,7 @@
-﻿import test from 'node:test'
+import test from 'node:test'
 import assert from 'node:assert/strict'
-import {scenario,stages,compact,business} from '../src/client/scenarios.js'
-import {review} from '../src/client/insight.js'
+import {scenario,stages,compact,business} from '../src/lux/scenarios.js'
+import {review} from '../src/lux/insight.js'
 for(const [id,total,hours,kind] of [['vpn','26h 20m','10h 20m','return'],['dock','71h','7h','hold'],['payroll','48h','16h','reopen']]){
  test(id+' stages partition elapsed time and scheduled time',()=>{
   const m=scenario(id),list=stages(m)

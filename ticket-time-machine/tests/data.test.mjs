@@ -1,6 +1,6 @@
-﻿import test from 'node:test'
+import test from 'node:test'
 import assert from 'node:assert/strict'
-import {load} from '../src/client/data.js'
+import {load} from '../src/lux/data.js'
 const ticket={number:'INC0000060',sys_id:'a'.repeat(32),sys_mod_count:'5',sys_created_on:'2026-01-01 00:00:00',closed_at:'2026-01-02 00:00:00',state:'7'}
 globalThis.window={g_ck:'test'}
 function mock(overrides={}){

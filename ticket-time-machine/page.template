@@ -1,4 +1,4 @@
-﻿import { UiPage } from '@servicenow/sdk/core'
+import { UiPage } from '@servicenow/sdk/core'
 import page from '../client/index.html'
 
 UiPage({
@@ -6,6 +6,5 @@ UiPage({
     endpoint: '__SCOPE___timeline.do',
     direct: true,
     html: page,
-    description: 'Read-only incident replay using session-authorized Table API data',
+    description: 'Ticket Time Machine • standalone host for the Lux replay page',
 })
-

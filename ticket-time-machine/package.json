@@ -1,17 +1,20 @@
 {
   "name": "ticket-time-machine",
-  "version": "1.2.1",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "now-sdk build",
+    "build": "node scripts/standalone.mjs && now-sdk build",
     "deploy": "now-sdk install",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "dev": "now-sdk run dev"
   },
   "devDependencies": {
     "@servicenow/sdk": "4.15.0",
     "playwright-core": "1.66.1",
-    "axe-core": "4.14.1"
+    "axe-core": "4.14.1",
+    "@swc/core": "1.15.43",
+    "esbuild": "0.28.1"
   },
   "engines": {
     "node": ">=24.14.1",
@@ -20,11 +23,22 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "@parcel/watcher",
+      "@servicenow/aiux-components-condition-builder",
+      "@servicenow/aiux-document-viewer",
+      "@swc/core",
+      "core-js",
       "isolated-vm",
       "libxmljs2",
       "sn-http-request"
     ]
   },
-  "packageManager": "pnpm@10.34.6"
+  "packageManager": "pnpm@10.34.6",
+  "dependencies": {
+    "@servicenow/aiux": "23.41.7",
+    "lit": "3.3.3"
+  },
+  "aiux": {
+    "basename": "ticket-time-machine",
+    "scope": "x_12345_replay"
+  }
 }
-
