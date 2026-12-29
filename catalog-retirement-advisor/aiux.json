@@ -1,0 +1,17 @@
+{
+  "name": "Knowledge Dead Ends",
+  "projectId": "x-1885084-kde-knowledge-dead-ends",
+  "basename": "knowledge-dead-ends",
+  "srcDir": "src/lux",
+  "landing": "/dashboard",
+  "createAnalyticsApp": false,
+  "development": {
+    "auth": "basic"
+  },
+  "build": {
+    "exclude": [
+      "**/*.test.js",
+      "**/test/**"
+    ]
+  }
+}
